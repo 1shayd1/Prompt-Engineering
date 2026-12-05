@@ -1,3 +1,3 @@
 ﻿model,prompt,answer duration,length
-gemma2:2b,upgraded requirements,30.905435769000178,120
-llama3.2:3b,upgraded requirements,55.741074284000206,199
+gemma2:2b,upgraded requirements,31.304244306997134,152
+llama3.2:3b,upgraded requirements,50.03455529799976,181
