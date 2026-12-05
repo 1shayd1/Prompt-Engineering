@@ -1,0 +1,11 @@
+﻿model,prompt,answer duration,length,format following
+gemma2:2b,summary,35.85923125900081,163,True
+llama3.2:3b,summary,58.83943942900078,198,True
+gemma2:2b,requirements,35.290375603999564,149,
+llama3.2:3b,requirements,39.847087398997246,139,
+gemma2:2b,problems,86.39974408300259,409,
+llama3.2:3b,problems,72.8206882409977,296,
+gemma2:2b,format,52.55989017699903,222,False
+llama3.2:3b,format,70.94623589500043,206,True
+gemma2:2b,hallucination,91.05410159800158,562,
+llama3.2:3b,hallucination,75.60298544500256,253,
