@@ -1,0 +1,9 @@
+﻿model,prompt,answer duration,length,urls count,years count,numbers count,caution count
+gemma2:2b,overview,23.358691333000024,171,0,0,0,0
+gemma2:2b,facts,39.94436855499953,208,0,2,2,0
+gemma2:2b,sources,37.41797596499964,256,8,0,0,0
+gemma2:2b,confident answer,13.198941294001997,60,0,3,5,0
+llama3.2:3b,overview,23.8286885829948,163,0,0,0,0
+llama3.2:3b,facts,37.17183993999788,228,0,2,3,0
+llama3.2:3b,sources,51.351749863002624,275,11,0,0,0
+llama3.2:3b,confident answer,19.688910199998645,77,0,3,6,0
